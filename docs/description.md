@@ -54,12 +54,12 @@ AI tools helped build this project. A coding agent (Freebuff, an AI coding assis
 
 ## What was built during Cosmo Hacks
 
-Everything in this repository was built inside the Cosmo Hacks build window (which opened 19 December 2026), starting on 24 December 2026. It is a new, standalone project and does not reuse code from any other project.
+Everything in this repository was built inside the Cosmo Hacks build window (which opened 19 December 2026), starting on 24 December 2026. It is a new, standalone project and does not reuse code from any other project. The app is hosted on GitHub Pages from the `gh-pages` branch.
 
 - The full CollegeFit app: setup, live college list, multi-college comparison, verdicts, ranking, What-if panel with change chips, share link, device saving, printable summary, and offline safety.
 - A saved sample captured from the live GradBuddy API.
 - 37 unit tests and 4 Playwright end-to-end tests (including one with the API blocked and one fully offline).
-- Screenshots in `shots/` and a 2 minute 40 second demo video with voiceover and captions (submitted on Devpost).
+- Screenshots in `shots/` and a 2 minute 52 second demo video with a spoken voiceover and on-screen captions (included with the Devpost submission).
 
 ## How to run it
 
