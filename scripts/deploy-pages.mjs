@@ -11,7 +11,14 @@ import { join } from 'node:path';
 
 const run = (cmd, args, cwd) => execFileSync(cmd, args, { cwd, stdio: 'inherit' });
 
-const remoteUrl = execFileSync('git', ['remote', 'get-url', 'origin'], { encoding: 'utf8' }).trim();
+let remoteUrl = process.env.DEPLOY_REMOTE || '';
+if (!remoteUrl) {
+  try {
+    remoteUrl = execFileSync('git', ['remote', 'get-url', 'origin'], { encoding: 'utf8' }).trim();
+  } catch {
+    throw new Error('No git remote named origin. Set DEPLOY_REMOTE to the repository URL.');
+  }
+}
 run('npm', ['run', 'build'], process.cwd());
 
 const outDir = join(process.cwd(), 'dist');
